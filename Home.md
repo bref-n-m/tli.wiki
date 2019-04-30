@@ -12,7 +12,7 @@ Page 29 à 40 du doc TLI
 - Page d'information
 - Page de consultation la liste des symptômes
 - Page d'affichage de certaines pathologies en fonction de différents critères
-- Page de recherche de pathologies comportant certains symptômes
+- Page de recherche de pathologies par mot-clef
     - Identification nécéssaire
 - Système gestion d'utilisateurs
     - Inscription
