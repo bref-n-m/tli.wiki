@@ -36,15 +36,17 @@ Page 29 à 40 du doc TLI
 - Ajax -> Concernant les filtres sur tableau
 - WS en REST Json  
 
-### Reflexion d'utilisation sur
-- Moteur de template "Marty"
-- Moteur de routing
+### Reflexion d'utilisation
+- Moteur de template TWIG
+- Moteur de routing maison
+- Repository pour interroger la BD
+- Framework PHP maison
+- Framework CSS maison
+- API + WS -> Ajax / JQuery
 
 ## BD
 
-Utilisation de la BD fournie sans Modification
-Pour l'instant on ne fait pas évoluer la base de données
-
-Création d'un système PDO pour interroger la base de données (comme repository)
+Utilisation de la BD fournie avec légère modification (ajout table utilisateur)
+Création d'un système PDO pour interroger la base de données (repository)
 
 -> Attention aux injections SQL 
